@@ -1,4 +1,4 @@
-<img alt="MC Engine - Banner" src="https://github.com/user-attachments/assets/4f4ed954-89f7-4ff0-8ddc-da8aa5aaf117" />
+<img alt="MC Engine - Banner" src="https://github.com/user-attachments/assets/90cd8bac-eae3-4d00-adf3-1e3d26d5a7f0" />
 
 [![CurseForge Version](https://img.shields.io/curseforge/v/1672472?logo=curseforge&link=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Fmc-engine)](https://www.curseforge.com/minecraft/mc-mods/mc-engine)
 [![CurseForge Downloads](https://img.shields.io/curseforge/dt/1672472?logo=curseforge&color=%23F16436&link=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Fmc-engine)
@@ -38,4 +38,4 @@ MC Engine is currently in a public alpha, with most of its planned features stil
 ### How To Access The Engine UI:
 MC Engine has a custom UI built with ImGuiMC that all centers around a central Nav Bar. If you're in a singleplayer world or an operator on a server with the mod installed, you can click "O" (rebindable in the keybinds menu) to toggle on and off the engine's Nav Bar.
 
-<img alt="Navigation Bar Screenshot" src="https://github.com/user-attachments/assets/fe1d74b5-69d1-43a5-b212-4cabaa0c051b" />
+<img alt="Navigation Bar Screenshot" src="https://github.com/user-attachments/assets/1e278911-4861-4b25-b530-62289ad9b0b0" />
