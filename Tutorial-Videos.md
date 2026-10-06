@@ -14,6 +14,7 @@ Downloading The Mod
 
 Accessing The Engine UI
 * Opening The Navigation Bar
+* Navigation Bar Permissions
 * Navigation
 
 Client Engine Settings
