@@ -30,3 +30,7 @@ Regions
 * Radial
 * Linear
 
+Useful Integrations
+* FancyMenu
+* Sound Libraries
+
