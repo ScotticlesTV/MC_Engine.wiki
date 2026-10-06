@@ -8,6 +8,9 @@ Downloading The Mod
 * Where To Find It
 * Dependencies
 * Incompatibilities
+* CurseForge Install Guide
+* Modrinth Install Guide
+* Vanilla Launcher Install Guide
 
 Accessing The Engine UI
 * Opening The Navigation Bar
