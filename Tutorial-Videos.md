@@ -8,7 +8,7 @@ Each feature of MC Engine will have a corresponding tutorial video that explains
 > * Where To Find It
 > * Dependencies
 > * Incompatibilities
-* Accessing The Engine UI
+* Accessing The Engine UI + Navigation
 * Client Engine Settings
 * Vanilla UIs
 * Regions
