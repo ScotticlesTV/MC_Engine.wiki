@@ -41,6 +41,8 @@ The time it takes for the Region Sound to fade out when a player leaves the Regi
 * Set via a text input.
 * Can be any float.
 
+
+
 # Linear Regions
 A regions based around 2 corner points, forming a rectangle for the region shape.
 ## Region Name:
