@@ -80,5 +80,3 @@ The volume of the Region Sound.
 The time it takes for the Region Sound to fade out when a player leaves the Region.
 * Set via a text input.
 * Can be any float.
-
-## How To Use The Editor:
