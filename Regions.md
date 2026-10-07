@@ -4,7 +4,7 @@ Regions are custom areas centered around a set position with a radius that defin
 
 # Radial Regions
 A region based around a single point with a radius, forming a sphere for the region shape.
-<img alt="Regions Interface Screenshot" src="https://github.com/user-attachments/assets/aefff81f-173e-48f1-8997-4e19a5400a38" />
+<img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
 ## Region Name:
 The name of the Region shown in the Region editor.
 * Set via a text input.
@@ -45,6 +45,8 @@ The time it takes for the Region Sound to fade out when a player leaves the Regi
 
 # Linear Regions
 A regions based around 2 corner points, forming a rectangle for the region shape.
+<img alt="Linear Regions Interface Screenshot" src="https://github.com/user-attachments/assets/00bcfcf0-e6f0-4e97-abaf-a7a861708846" />
+
 ## Region Name:
 The name of the Region shown in the Region editor.
 * Set via a text input.
