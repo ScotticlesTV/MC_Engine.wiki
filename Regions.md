@@ -1,10 +1,10 @@
 # Overview
 Regions are custom areas centered around a set position with a radius that defines the region borders with enter and exit events that let you set custom command reactions to those events.
 
-<img alt="Regions Interface Screenshot" src="https://github.com/user-attachments/assets/aefff81f-173e-48f1-8997-4e19a5400a38" />
 
 # Radial Regions
 A region based around a single point with a radius, forming a sphere for the region shape.
+<img alt="Regions Interface Screenshot" src="https://github.com/user-attachments/assets/aefff81f-173e-48f1-8997-4e19a5400a38" />
 ## Region Name:
 The name of the Region shown in the Region editor.
 * Set via a text input.
