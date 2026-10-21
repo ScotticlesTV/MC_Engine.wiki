@@ -11,7 +11,7 @@ The name of the Point Light shown in the Light Editor.
 * Can be any string of numbers/letters.
 
 ## Light Brightness:
-The Point Light's brightness.
+The Point Light's visual brightness, how much light the Point Light emits.
 * Set via a text input
 * Can be any positive or negative number (floating point values are allowed)
 
@@ -21,7 +21,7 @@ The Point Light's color.
 * Can be any whole number from 0-255.
 
 ## Light Position:
-The Light’s location.
+The Point Light’s location.
 * Set via 3 separate X, Y, and Z inputs.
 * Can be floating point values (decimals).
 
@@ -32,16 +32,16 @@ The Point Light's radius.
 * Positive values are recommended.
 
 ## Set Position To View
-Set the light's position to the player's current view position.
+Set the Point Light's position to the player's current view position.
 * A clickable button.
 
 ## Occlusion Enabled:
-Whether or not the light casts shadows
+Whether or not the Point Light casts shadows on blocks.
 * Toggleable via a checkbox.
 * Can be True or False.
 
 ## In-Scattering:
-The "visibility" of the light in air.
+The visibility of the Point Light in air.
 * Set via a text input.
 * Can be any positive or negative number (floating point values are allowed)
 * Positive values are recommended.
