@@ -5,38 +5,43 @@ MC Engine's Lights system saves, loads, and sync light objects by the [Veil libr
 # Point Lights
 A source of light that emits outwards from a single point in the world.
 <img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
-## Region Name:
-The name of the Region shown in the Region editor.
+## Light Name:
+The name of the Point Light shown in the Light Editor.
 * Set via a text input.
 * Can be any string of numbers/letters.
-## Region Enabled:
-Whether or not the Region Commands and 
+
+## Light Brightness:
+The Point Light's brightness.
+* Set via a text input
+* Can be any positive or negative number (floating point values are allowed)
+
+## Light Color:
+The Point Light's color.
+* Set 3 separate R, G, and B text inputs.
+* Can be any whole number from 0-255.
+
+## Light Position:
+The Light’s location.
+* Set via 3 separate X, Y, and Z inputs.
+* Can be floating point values (decimals).
+
+## Light Radius:
+The Point Light's radius.
+* Set via a text input
+* Can be any positive or negative number whole number.
+* Positive values are recommended.
+
+## Set Position To View
+Set the light's position to the player's current view position.
+* A clickable button.
+
+## Occlusion Enabled:
+Whether or not the light casts shadows
 * Toggleable via a checkbox.
 * Can be True or False.
-## Region Position:
-The Region’s location.
-* Set via 3 separate X, Y, and Z inputs.
-* Must be whole numbers.
-## Region Radius:
-The radius/size of the region based around the region position.
-* Set via a text input that takes any positive whole number.
-## Enter Commands:
-A list of commands that run when a player enters the region radius.
+
+## In-Scattering:
+The "visibility" of the light in air.
 * Set via a text input.
-* Can be any chat-executable command from vanilla Minecraft or added by another loaded mod.
-## Exit Commands:
-A list of commands that run when a player exits the region radius.
-* Set via a text input.
-* Can be any chat-executable command from vanilla Minecraft or added by another loaded mod.
-## Region Sound:
-The sound that plays when a player enters the region radius.
-* Set via a text input.
-* Can be any vanilla sound, a sound added by a resource pack, or any sound added by another loaded mod.
-## Region Sound Volume:
-The volume of the Region Sound.
-* Set via a text input.
-* Can be any float.
-## Region Sound Fade Duration:
-The time it takes for the Region Sound to fade out when a player leaves the Region.
-* Set via a text input.
-* Can be any float.
+* Can be any positive or negative number (floating point values are allowed)
+* Positive values are recommended.
