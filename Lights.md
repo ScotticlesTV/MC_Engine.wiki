@@ -47,6 +47,10 @@ The visibility of the Point Light in air.
 * Can be any positive or negative number (floating point values are allowed)
 * Positive values are recommended.
 
+## Remove Light:
+Remove the currently opened Point Light.
+* A clickable button.
+
 # Area Lights
 A source of light that emits outwards from a invisible flat plane in the world.
 <img alt="MC Engine - Area Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/38ae9a1b-68fb-4a96-911a-828521c02bfb" />
@@ -102,6 +106,10 @@ The visibility of the Area Light in air.
 * Can be any positive or negative number (floating point values are allowed)
 * Positive values are recommended.
 
+## Remove Light:
+Remove the currently opened Area Light.
+* A clickable button.
+
 # Directional Lights
 A source of light that emits globally, affecting all block in the world.
 <img alt="Directional Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/2eed96d6-d946-4f3c-a6e8-9dd1c0bdc0fc" />
@@ -130,6 +138,10 @@ The direction from which the Directional Light emits its light.
 Whether or not the Point Light casts shadows on blocks.
 * Toggleable via a checkbox.
 * Can be True or False.
+
+## Remove Light:
+Remove the currently opened Directional Light.
+* A clickable button.
 
 # Spot Lights
 A source of light that emits outwards in a cone from a single point in the world.
@@ -179,3 +191,7 @@ The visibility of the Spot Light in air.
 * Set via a text input.
 * Can be any positive or negative number (floating point values are allowed)
 * Positive values are recommended.
+
+## Remove Light:
+Remove the currently opened Spot Light.
+* A clickable button.
