@@ -1,8 +1,8 @@
 # Overview
-Regions are custom areas centered around a set position with a radius that defines the region borders with enter and exit events that let you set custom command reactions to those events.
+MC Engine's Lights system saves, loads, and sync light objects by the [Veil library by Foundry](https://modrinth.com/mod/veil). 4 different types of lights allow for the addition of static world lighting that are modifiable via MC Engine's custom Light Editor (based off of Veil's Light Editor).
 
 
-# Radial Regions
+# Point Lights
 A region based around a single point with a radius, forming a sphere for the region shape.
 <img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
 ## Region Name:
