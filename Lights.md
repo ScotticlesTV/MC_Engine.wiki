@@ -1,5 +1,5 @@
 # Overview
-MC Engine's Lights system saves, loads, and sync light objects by the [Veil library by Foundry](https://modrinth.com/mod/veil). 4 different types of lights allow for the addition of static world lighting that are modifiable via MC Engine's custom Light Editor (based off of Veil's Light Editor).
+MC Engine's Lights system saves, loads, and sync light objects by the [Veil library by Foundry](https://modrinth.com/mod/veil). Four different types of lights allow for the addition of static world lighting that are modifiable via MC Engine's custom Light Editor (based off of Veil's Light Editor).
 
 
 # Point Lights
@@ -42,6 +42,137 @@ Whether or not the Point Light casts shadows on blocks.
 
 ## In-Scattering:
 The visibility of the Point Light in air.
+* Set via a text input.
+* Can be any positive or negative number (floating point values are allowed)
+* Positive values are recommended.
+
+# Area Lights
+A source of light that emits outwards from a invisible flat plane in the world.
+<img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
+## Light Name:
+The name of the Area Light shown in the Light Editor.
+* Set via a text input.
+* Can be any string of numbers/letters.
+
+## Light Brightness:
+The Area Light's visual brightness, how much light the Area Light emits.
+* Set via a text input
+* Can be any positive or negative number (floating point values are allowed)
+
+## Light Color:
+The Area Light's color.
+* Set 3 separate R, G, and B text inputs.
+* Can be any whole number from 0-255.
+
+## Light Position:
+The Area Light’s location.
+* Set via 3 separate X, Y, and Z inputs.
+* Can be floating point values (decimals).
+
+## Light Size:
+The size of the plane the Area Light emits light from.
+* Set via 2 separate X and Y inputs.
+* Can be any positive or negative number (floating point values are allowed)
+
+## Light Orientation:
+The Area Light's orientation.
+* Set via 4 separate X, Y, Z, and W inputs.
+* Can be any positive or negative number number (floating point values are allowed).
+
+## Set Orientation Position To View
+Set the Area Light's position and orientation to the player's current view position and view orientation.
+* A clickable button.
+
+## Light Angle:
+The angle at which light spreads from the Area Light's emitting plane.
+* Set via a text input.
+* Can be any positive or negative number (floating point values are allowed).
+* Positive values are recommended.
+
+## Occlusion Enabled:
+Whether or not the Area Light casts shadows on blocks.
+* Toggleable via a checkbox.
+* Can be True or False.
+
+## In-Scattering:
+The visibility of the Area Light in air.
+* Set via a text input.
+* Can be any positive or negative number (floating point values are allowed)
+* Positive values are recommended.
+
+# Directional Lights
+A source of light that emits globally, affecting all block in the world.
+<img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
+## Light Name:
+The name of the Directional Light shown in the Light Editor.
+* Set via a text input.
+* Can be any string of numbers/letters.
+
+## Light Brightness:
+The Directional Light's visual brightness, how much light the Directional Light emits.
+* Set via a text input
+* Can be any positive or negative number (floating point values are allowed)
+
+## Light Color:
+The Directional Light's color.
+* Set 3 separate R, G, and B text inputs.
+* Can be any whole number from 0-255.
+
+## Light Directional:
+The direction from which the Directional Light emits its light.
+* Set via 3 separate X, Y, and Z inputs.
+* Can be any positive or negative number (floating point values are allowed)
+
+## Occlusion Enabled:
+Whether or not the Point Light casts shadows on blocks.
+* Toggleable via a checkbox.
+* Can be True or False.
+
+# Spot Lights
+A source of light that emits outwards in a cone from a single point in the world.
+<img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
+## Light Name:
+The name of the Spot Light shown in the Light Editor.
+* Set via a text input.
+* Can be any string of numbers/letters.
+
+## Light Brightness:
+The Spot Light's visual brightness, how much light the Spot Light emits.
+* Set via a text input
+* Can be any positive or negative number (floating point values are allowed)
+
+## Light Color:
+The Spot Light's color.
+* Set 3 separate R, G, and B text inputs.
+* Can be any whole number from 0-255.
+
+## Light Position:
+The Spot Light’s location.
+* Set via 3 separate X, Y, and Z inputs.
+* Can be floating point values (decimals).
+
+## Light Orientation:
+The Sot Light's orientation.
+* Set via 4 separate X, Y, Z, and W inputs.
+* Can be any positive or negative number number (floating point values are allowed).
+
+## Set Orientation Position To View
+Set the Spot Light's position and orientation to the player's current view position and view orientation.
+* A clickable button.
+
+## Light Angle:
+The Spot at which light spreads from the Spot Light's emitting point.
+* Set via a text input.
+* Can be any positive or negative number (floating point values are allowed).
+* Positive values are recommended.
+
+## Occlusion Enabled:
+Whether or not the Spot Light casts shadows on blocks.
+* Toggleable via a checkbox.
+* Can be True or False.
+
+## In-Scattering:
+The visibility of the Spot Light in air.
 * Set via a text input.
 * Can be any positive or negative number (floating point values are allowed)
 * Positive values are recommended.
