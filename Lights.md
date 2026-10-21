@@ -4,7 +4,8 @@ MC Engine's Lights system saves, loads, and sync light objects by the [Veil libr
 
 # Point Lights
 A source of light that emits outwards from a single point in the world.
-<img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
+<img alt="Point Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/2e2d679b-0e90-4cf1-8c8d-69780e1ade7a" />
+
 ## Light Name:
 The name of the Point Light shown in the Light Editor.
 * Set via a text input.
@@ -48,7 +49,8 @@ The visibility of the Point Light in air.
 
 # Area Lights
 A source of light that emits outwards from a invisible flat plane in the world.
-<img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
+<img alt="MC Engine - Area Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/38ae9a1b-68fb-4a96-911a-828521c02bfb" />
+
 ## Light Name:
 The name of the Area Light shown in the Light Editor.
 * Set via a text input.
@@ -102,7 +104,8 @@ The visibility of the Area Light in air.
 
 # Directional Lights
 A source of light that emits globally, affecting all block in the world.
-<img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
+<img alt="Directional Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/2eed96d6-d946-4f3c-a6e8-9dd1c0bdc0fc" />
+
 ## Light Name:
 The name of the Directional Light shown in the Light Editor.
 * Set via a text input.
@@ -130,7 +133,7 @@ Whether or not the Point Light casts shadows on blocks.
 
 # Spot Lights
 A source of light that emits outwards in a cone from a single point in the world.
-<img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
+<img alt="Spot Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/e4478d3a-92c7-4fe6-a177-21e0fb30745f" />
 ## Light Name:
 The name of the Spot Light shown in the Light Editor.
 * Set via a text input.
