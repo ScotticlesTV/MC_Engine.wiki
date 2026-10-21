@@ -3,7 +3,7 @@ MC Engine's Lights system saves, loads, and sync light objects by the [Veil libr
 
 
 # Point Lights
-A region based around a single point with a radius, forming a sphere for the region shape.
+A source of light that emits outwards from a single point in the world.
 <img alt="Radial Regions Interface Screenshot" src="https://github.com/user-attachments/assets/0a3be128-f853-42b9-aa73-acecb392f74e" />
 ## Region Name:
 The name of the Region shown in the Region editor.
