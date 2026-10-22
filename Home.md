@@ -1,8 +1,7 @@
 <img alt="MC Engine - Banner" src="https://github.com/user-attachments/assets/90cd8bac-eae3-4d00-adf3-1e3d26d5a7f0" />
 
 [![CurseForge Version](https://img.shields.io/curseforge/v/1672472?logo=curseforge&color=%23F16436)](https://www.curseforge.com/minecraft/mc-mods/mc-engine/files/8757001)
-[![CurseForge Downloads](https://img.shields.io/curseforge/dt/1672472?logo=curseforge&color=%23F16436&link=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Fmc-engine)
-](https://www.curseforge.com/minecraft/mc-mods/mc-engine)
+[![CurseForge Downloads](https://img.shields.io/curseforge/dt/1672472?logo=curseforge&color=%23F16436&link=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Fmc-engine)](https://www.curseforge.com/minecraft/mc-mods/mc-engine)
 [![Modrinth Version](https://img.shields.io/modrinth/v/mc-engine?logo=modrinth&color=%2300AF5C)](https://modrinth.com/mod/mc-engine/version/0.3.0)
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/mc-engine?logo=modrinth&color=%2300AF5C)](https://modrinth.com/mod/mc-engine)
 
