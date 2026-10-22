@@ -1,6 +1,11 @@
 # Overview
 Regions are custom areas centered around a set position with a radius that defines the region borders with enter and exit events that let you set custom command reactions to those events.
 
+# Saving And Loading
+MC Engine's Regions are automatically saved to a .json file (regions.json) in the world save file when the world/server closes. When the world/server opens again, the regions are automatically loaded again from the same file, allowing them to stay persistent between server/world starts and stops.
+
+# Syncing
+MC Engine's Regions are networked to work on multiplayer servers, so when a player joins the server, all Region data will be given to them so they are up to date and can interact with the regions as everyone else can. MC Engine's Regions also sync to all connected players as changes are made in the editor on the server. This means that all connected players can see edits made by other players in real time, and the editor will reflect those changes.
 
 # Radial Regions
 A region based around a single point with a radius, forming a sphere for the region shape.
