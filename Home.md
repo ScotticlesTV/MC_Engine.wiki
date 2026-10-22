@@ -3,6 +3,8 @@
 [![CurseForge Version](https://img.shields.io/curseforge/v/1672472?logo=curseforge&color=%23F16436)](https://www.curseforge.com/minecraft/mc-mods/mc-engine/files/8757001)
 [![CurseForge Downloads](https://img.shields.io/curseforge/dt/1672472?logo=curseforge&color=%23F16436&link=https%3A%2F%2Fwww.curseforge.com%2Fminecraft%2Fmc-mods%2Fmc-engine)
 ](https://www.curseforge.com/minecraft/mc-mods/mc-engine)
+[![Modrinth Version](https://img.shields.io/modrinth/v/mc-engine?logo=modrinth&color=%2300AF5C)](https://modrinth.com/mod/mc-engine/version/0.3.0)
+[![Modrinth Downloads](https://img.shields.io/modrinth/dt/mc-engine?logo=modrinth&color=%2300AF5C)](https://modrinth.com/mod/mc-engine)
 
 
 This wiki page is a living document as MC Engine changes and evolves throughout its development. Expect changes and reformatting to happen fairly frequently during the alpha stages of the engine's development, but know all depreciated/old information will be kept in an archive so that ideas, notes, and features will be publicly viewable for all to see so long as the engine is being developed.
