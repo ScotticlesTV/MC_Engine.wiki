@@ -25,7 +25,7 @@ MC Engine is also designed to help with adventure maps or fully-fledged games wi
 Fabric 1.21.1
 
 ### Where To Download:
-Modrinth (Currently Under Review - https://modrinth.com/mod/mc-engine)
+Modrinth (https://modrinth.com/mod/mc-engine)
 
 Curseforge (https://www.curseforge.com/minecraft/mc-mods/mc-engine)
 
