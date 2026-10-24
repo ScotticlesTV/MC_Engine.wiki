@@ -4,8 +4,8 @@
 ### [Vanilla Features Given GUIs](Vanilla‐Features‐Given‐GUIs)
 ### [Regions](Regions)
 ### [Client Engine Settings](Client-Engine-Settings)
-### [Lights](Lights)
 ## Work In Progress Features
+### [Lights](Lights)
 ### [Interactions](Interactions)
 ### [Music](Music)
 ## Unimplemented Features
