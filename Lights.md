@@ -52,6 +52,10 @@ The visibility of the Point Light in air.
 * Can be any positive or negative number (floating point values are allowed)
 * Positive values are recommended.
 
+## Duplicate Light:
+Create a new Point Light with all the same parameters as the Point Light this is clicked on.
+* A clickable button.
+
 ## Remove Light:
 Remove the currently opened Point Light.
 * A clickable button.
@@ -111,6 +115,11 @@ The visibility of the Area Light in air.
 * Can be any positive or negative number (floating point values are allowed)
 * Positive values are recommended.
 
+
+## Duplicate Light:
+Create a new Area Light with all the same parameters as the Area Light this is clicked on.
+* A clickable button.
+
 ## Remove Light:
 Remove the currently opened Area Light.
 * A clickable button.
@@ -134,7 +143,7 @@ The Directional Light's color.
 * Set 3 separate R, G, and B text inputs.
 * Can be any whole number from 0-255.
 
-## Light Directional:
+## Light Direction:
 The direction from which the Directional Light emits its light.
 * Set via 3 separate X, Y, and Z inputs.
 * Can be any positive or negative number (floating point values are allowed)
@@ -143,6 +152,10 @@ The direction from which the Directional Light emits its light.
 Whether or not the Point Light casts shadows on blocks.
 * Toggleable via a checkbox.
 * Can be True or False.
+
+## Duplicate Light:
+Create a new Directional Light with all the same parameters as the Directional Light this is clicked on.
+* A clickable button.
 
 ## Remove Light:
 Remove the currently opened Directional Light.
@@ -197,6 +210,10 @@ The visibility of the Spot Light in air.
 * Set via a text input.
 * Can be any positive or negative number (floating point values are allowed)
 * Positive values are recommended.
+
+## Duplicate Light:
+Create a new Spot Light with all the same parameters as the Spot Light this is clicked on.
+* A clickable button.
 
 ## Remove Light:
 Remove the currently opened Spot Light.
