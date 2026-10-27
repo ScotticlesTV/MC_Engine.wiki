@@ -9,7 +9,7 @@ MC Engine's Lights are networked to work on multiplayer servers, so when a playe
 
 # Point Lights
 A source of light that emits outwards from a single point in the world.
-<img alt="Point Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/2e2d679b-0e90-4cf1-8c8d-69780e1ade7a" />
+<img alt="Point Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/75441368-66b7-4f36-9c54-cdd44db73269" />
 
 ## Light Name:
 The name of the Point Light shown in the Light Editor.
@@ -58,7 +58,7 @@ Remove the currently opened Point Light.
 
 # Area Lights
 A source of light that emits outwards from a invisible flat plane in the world.
-<img alt="MC Engine - Area Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/38ae9a1b-68fb-4a96-911a-828521c02bfb" />
+<img alt="MC Engine - Area Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/09f6182b-354f-4cb2-aec2-197f55c9bf78" />
 
 ## Light Name:
 The name of the Area Light shown in the Light Editor.
@@ -117,7 +117,7 @@ Remove the currently opened Area Light.
 
 # Directional Lights
 A source of light that emits globally, affecting all block in the world.
-<img alt="Directional Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/2eed96d6-d946-4f3c-a6e8-9dd1c0bdc0fc" />
+<img alt="Directional Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/c2d7e50c-fe83-416a-a73f-98a90a9ae451" />
 
 ## Light Name:
 The name of the Directional Light shown in the Light Editor.
@@ -150,7 +150,8 @@ Remove the currently opened Directional Light.
 
 # Spot Lights
 A source of light that emits outwards in a cone from a single point in the world.
-<img alt="Spot Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/e4478d3a-92c7-4fe6-a177-21e0fb30745f" />
+<img alt="Spot Lights Interface And Visuals Screenshot" src="https://github.com/user-attachments/assets/1676007a-7636-4127-bc53-44cdf5050a29" />
+
 ## Light Name:
 The name of the Spot Light shown in the Light Editor.
 * Set via a text input.
