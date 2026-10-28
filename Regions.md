@@ -15,7 +15,7 @@ The name of the Region shown in the Region editor.
 * Set via a text input.
 * Can be any string of numbers/letters.
 ## Region Enabled:
-Whether or not the Region Commands and 
+Whether or not the Region Commands are run when entering or leaving the Region.
 * Toggleable via a checkbox.
 * Can be True or False.
 ## Region Position:
@@ -56,7 +56,7 @@ The name of the Region shown in the Region editor.
 * Set via a text input.
 * Can be any string of numbers/letters.
 ## Region Enabled:
-Whether or not the Region Commands and 
+Whether or not the Region Commands are run when entering or leaving the Region.
 * Toggleable via a checkbox.
 * Can be True or False.
 ## Region Position 1:
