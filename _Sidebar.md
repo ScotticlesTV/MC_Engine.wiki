@@ -6,6 +6,7 @@
 ### [Client Engine Settings](Client-Engine-Settings)
 ## Work In Progress Features
 ### [Lights](Lights)
+### [Light Profiles](Light-Profiles)
 ### [Interactions](Interactions)
 ### [Music](Music)
 ## Unimplemented Features
