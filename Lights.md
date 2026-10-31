@@ -1,8 +1,10 @@
 # Overview
-MC Engine's Lights system saves, loads, and sync light objects by the [Veil Library by Foundry](https://modrinth.com/mod/veil). Four different types of lights allow for the addition of static world lighting that are modifiable via MC Engine's custom Light Editor (based off of Veil's Light Editor).
+MC Engine's Lights system saves, loads, and sync light objects from the [Veil Library by Foundry](https://modrinth.com/mod/veil). Four different types of lights allow for the addition of heavily-customizable world lighting that is modifiable via MC Engine's custom Light Editor (based off of Veil's Light Editor with additional parameters for usability).
 
 # Saving And Loading
-MC Engine's Lights are automatically saved to a .json file (lights.json) in the world save file when the world/server closes. When the world/server opens again, the lights are automatically loaded again from the same file, allowing them to stay persistent between server/world starts and stops.
+
+
+MC Engine's Lights are automatically saved to a .json file (lights.json - The world's default [Light Profile](Light-Profiles)) in the world save file when the world/server closes. When the world/server opens again, the lights are automatically loaded again from the same file, allowing them to stay persistent between server/world starts and stops. Lights can also be manually saved to a custom [Light Profile](Light-Profiles) to allow for extra dynamicism when using the world lights.
 
 # Syncing
 MC Engine's Lights are networked to work on multiplayer servers, so when a player joins the server, all Light data will be given to them so they are up to date and can see the light as they appear for everyone else. MC Engine's Lights also sync to all connected players as changes are made in the editor on the server. This means that all connected players can see edits made by other players in real time, and the editor will reflect those changes.
