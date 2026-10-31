@@ -3,7 +3,6 @@ MC Engine's Lights system saves, loads, and sync light objects from the [Veil Li
 
 # Saving And Loading
 
-
 MC Engine's Lights are automatically saved to a .json file (lights.json - The world's default [Light Profile](Light-Profiles)) in the world save file when the world/server closes. When the world/server opens again, the lights are automatically loaded again from the same file, allowing them to stay persistent between server/world starts and stops. Lights can also be manually saved to a custom [Light Profile](Light-Profiles) to allow for extra dynamicism when using the world lights.
 
 # Syncing
