@@ -1,8 +1,7 @@
 # Overview
 MC Engine's Light Profiles system allows you to create and switch out sets of Lights in real time to allow for more dynamic world lighting and region-based loading for extra performance.
 
-// ---------- UI Screenshot Will Go Here When I Have Time To Get One ---------- \\
-
+<img alt="Light Profile Editor UI Screenshot" src="https://github.com/user-attachments/assets/a70bf994-e513-43a7-9520-ac9062e58336" />
 
 ## Default Profile
 
