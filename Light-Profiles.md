@@ -22,3 +22,7 @@ Custom Light Profiles can be created or saved to by inputting the name of the pr
 ### Loading
 
 After creating a custom Light Profile, the profile can be later loaded by entering the name of the profile you wish to load into text box under Light Profile Editing in the Light Profile Editor and clicking the load button under the same header. If a Light Profile exists with the chosen name, all Lights from that profile will be loaded and the Light Profile Editor's current profile text will update to show the newly loaded Light Profile. If a Light Profile doesn't exist by the chosen name, an error message will be sent to all players with the Engine UI currently open and the currently loaded Light Profile will remain open.  An empty name cannot be used for the Light Profile.
+
+## Commands & Region Interaction
+
+Light Profiles can be saved and loaded using a custom command, "/ligthprofile". This command takes two parameters: {action} and {profileName}. The action parameter can be either Save or Load and will function the same as the Save and Load buttons within the Light Profile Editor. The profileName works the same as the name parameter in the Light Profile Editor and can be any valid String with no spaces. This command also allows light profiles to be changed on Region enter or exit. The command needs to be run as a player, so if you want to use the command in the enter or exit commands of a Region, run the command from within an execute command *as the nearest player*. An example could look like this: "/execute as @p run lightprofile load lights". 
