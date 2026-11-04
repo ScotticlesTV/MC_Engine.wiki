@@ -14,4 +14,5 @@ Dev Talkthrough lets you play through the map with audio clips talking about how
 
 # Demo Map Links (Will Be Added Once Demo Map Is Finished And Public):
 * Modrinth
+* CurseForge
 * YouTube Video
