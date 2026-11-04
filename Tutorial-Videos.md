@@ -30,6 +30,19 @@ Regions
 * Radial
 * Linear
 
+Lights
+* Area
+* Point
+* Directional
+* Spot
+
+Light Profiles
+* Default Profile
+* Saving
+* Loading
+* Commands
+* Region Integration
+
 Useful Integrations
 * FancyMenu
 * Sound Libraries
