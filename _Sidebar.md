@@ -3,17 +3,17 @@
 ## Fully Implemented Features
 ### [Vanilla Features Given GUIs](Vanilla‐Features‐Given‐GUIs)
 ### [Regions](Regions)
+### [Lights](Lights)
 ### [Client Engine Settings](Client-Engine-Settings)
 ## Work In Progress Features
-### [Lights](Lights)
 ### [Light Profiles](Light-Profiles)
 ### [Interactions](Interactions)
 ### [Music](Music)
+### [Demo Map](Demo-Map)
 ## Unimplemented Features
 ### [Engine UI Persistency](Engine-UI-Persistency)
 ### [Tutorial Videos](Tutorial-Videos)
 ### [Player Attributes](Player-Attributes)
-### [Demo Map](Demo-Map)
 ### Sequences
 ### Decals
 ### Modularity
