@@ -10,6 +10,7 @@
 ### [Interactions](Interactions)
 ### [Music](Music)
 ### [Demo Map](Demo-Map)
+### [Console](Console)
 ## Unimplemented Features
 ### [Engine UI Persistency](Engine-UI-Persistency)
 ### [Tutorial Videos](Tutorial-Videos)
