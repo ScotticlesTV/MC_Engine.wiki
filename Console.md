@@ -1,0 +1,2 @@
+# Overview
+The MC Engine "Console" is where messages related to all server-wide changes (Except general syncing, that would spam the console) are printed out for every player that has access to the Engine UI.
