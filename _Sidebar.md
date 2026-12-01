@@ -7,6 +7,7 @@
 ### [Light Profiles](Light-Profiles)
 ### [Client Engine Settings](Client-Engine-Settings)
 ### [Console](Console)
+### [Audio](Audio)
 ## Work In Progress Features
 ### [Interactions](Interactions)
 ### [Music](Music)
