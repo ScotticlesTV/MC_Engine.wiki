@@ -7,3 +7,5 @@ The MC Engine "Console" is where messages related to all server-wide changes (Ex
 - Loading a Light Profile (Successfully or Unsuccessfully)
 - Saving a Light Profile (Successfully or Unsuccessfully)
 - Deleting a Light Profile (Successfully or Unsuccessfully)
+- Disabling vanilla world music
+- Enabling vanilla world music
